@@ -1501,11 +1501,15 @@
       {
         "date": "2026-12-25",
         "count": 6
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0
       }
     ],
-    "today": 6,
+    "today": 0,
     "currentStreak": 1,
     "longestStreak": 5
   },
-  "updatedAt": "2026-12-25T06:09:16.623Z"
+  "updatedAt": "2026-12-26T05:58:36.969Z"
 }
